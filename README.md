@@ -2,99 +2,126 @@
 
 > **Voices Beyond Borders 🌍 | Jahan Har Hindustani Digital Star Banta Hai**
 
-## 🚀 Deploy on Vercel — Step by Step
-
-### Method 1: GitHub + Vercel (Recommended — Free)
-
-**Step 1 — GitHub par upload karo:**
-1. GitHub.com par jaao → New Repository banao
-2. Repository name: `starhindis`
-3. `index.html` aur `vercel.json` dono files upload karo
-4. Commit karo
-
-**Step 2 — Vercel se connect karo:**
-1. vercel.com par jaao → apna account (starhindis) open karo
-2. "Import Project" click karo
-3. GitHub repository select karo → `starhindis`
-4. Deploy button dabao
-5. **Live ho gaya!** 🎉
-
-**Step 3 — Custom Domain (Optional):**
-1. Vercel Dashboard → Settings → Domains
-2. `www.starhindis.in` ya `www.starhindis.com` add karo
-3. DNS settings apne domain provider mein update karo
+A Next.js production app — Star Hindis is India's largest multilingual digital media & monetization ecosystem with **31 channels · 24 languages · Academy · Creator Network · Brand Portal · Sponsorships · Revenue Systems — sab ek jagah.**
 
 ---
 
-### Method 2: Vercel CLI (Advanced)
+## 🚀 Tech Stack
+
+- **Framework:** Next.js 14 (App Router)
+- **Styling:** Tailwind CSS
+- **Icons:** Lucide React
+- **Forms:** Formspree (all submission forms post to `starhindis.com@gmail.com`)
+- **Analytics:** Google Tag Manager (`GTM-PXTF7C`)
+- **Ads:** Google AdSense (`ca-pub-7649377685423392`)
+- **Deploy:** Vercel
+
+---
+
+## 📁 Project Structure
+
+```
+starhindis/
+├── app/
+│   ├── layout.tsx              # Root layout — AdSense meta, GTM script, Navbar, Footer
+│   ├── page.tsx                # Homepage
+│   ├── channels/               # Channels directory + per-channel pages [slug]
+│   ├── academy/                # Star Hindis Academy
+│   ├── creator/                # Creator Network enrollment
+│   ├── brands/                 # Brand Sponsorship Portal
+│   ├── plans/                  # Membership Plans
+│   ├── founder/                # Founder Section
+│   ├── foundation/             # Founding Member Campaign (new)
+│   ├── sacred/                 # Sacred Channel — Makka Madina Aqsa
+│   ├── disclaimer/
+│   ├── privacy/
+│   └── terms/
+├── components/
+│   ├── Navbar.tsx
+│   ├── Footer.tsx
+│   ├── Hero.tsx
+│   ├── WorldMap.tsx            # Interactive world map — link channel to region
+│   ├── AdSlot.tsx              # AdSense ad slot component
+│   ├── forms/                  # Creator, Brand, Plans, Academy, Foundation forms
+│   └── ...
+├── lib/
+│   ├── data.ts                 # All 31 channel definitions + 24 languages
+│   ├── seo.ts                  # Site metadata, channel/language counts
+│   └── wordmarks.ts            # Native script wordmarks per language
+└── README.md
+```
+
+---
+
+## 🌐 31 Channels — Master List
+
+| # | Channel | Language | Handle |
+|---|---|---|---|
+| 01 | Star Hindis | हिन्दी | `@StarHindis` |
+| 02 | Star Hindis | اردو | `@StarHindisUrdu` |
+| 03 | Star Hindis | தமிழ் | `@StarHindisTamil` |
+| 04 | Star Hindis | తెలుగు | `@StarHindisTelugu` |
+| 05 | Star Hindis | বাংলা | `@StarHindisBengali` |
+| 06 | Star Hindis | मराठी | `@StarHindisMarathi` |
+| 07 | Star Hindis | ગુજરાતી | `@StarHindisGujarati` |
+| 08 | Star Hindis | ಕನ್ನಡ | `@StarHindisKannada` |
+| 09 | Star Hindis | മലയാളം | `@StarHindisMalayalam` |
+| 10 | Star Hindis | ਪੰਜਾਬੀ | `@StarHindisPunjabi` |
+| 11 | Star Hindis | ଓଡ଼ିଆ | `@StarHindisOdia` |
+| 12 | Star Hindis | অসমীয়া | `@StarHindisAssamese` |
+| 13 | Star Hindis English | English | `@StarHindisEnglish` |
+| 14 | Star Hindis Arabic | العربية | `@StarHindisArabic` |
+| 15 | Star Hindis French | Français | `@StarHindisFrench` |
+| 16 | Star Hindis German | Deutsch | `@StarHindisGerman` |
+| 17 | Star Hindis Spanish | Español | `@StarHindisSpanish` |
+| 18 | Star Hindis Portuguese | Português | `@StarHindisPortuguese` |
+| 19 | Star Hindis Russian | Русский | `@StarHindisRussian` |
+| 20 | Star Hindis Japanese | 日本語 | `@StarHindisJapanese` |
+| 21 | Star Hindis Mandarin | 中文 | `@StarHindisChinese` |
+| 22 | Star Hindis Turkish | Türkçe | `@StarHindisTurkish` |
+| 23 | Star Hindis Sanskrit | संस्कृत | `@StarHindisSanskrit` |
+| 24 | Star Hindis Persian | فارسی | `@StarHindisPersian` |
+| 25 | Star Hindis Biz | Business | `@StarHindisBiz` |
+| 26 | Star AI Ads | Advertising | `@StarAIAds` |
+| 27 | Star Hindis Fem | Women's Voices | `@StarHindisFem` |
+| 28 | Star Hindis Kids | Kids | `@StarHindisKids` |
+| 29 | Star Hindis Main | मुख्य हिन्दी चैनल | `@StarHindis` |
+| 30 | Sacred | Makka Madina Aqsa | — |
+| 31 | Additional | — | — |
+
+---
+
+## 🏛️ Foundation Page (`/foundation`)
+
+Founding Member Campaign landing page — not a donation page.
+
+**Sections:**
+- **Hero** — STAR HINDIS FOUNDATION • Education • Digital Empowerment • Community Development
+- **Initial Establishment Target** — ₹2,75,000 transparent breakdown (Digital Infrastructure ₹1,50,000 / AC ₹50,000 / Furniture ₹30,000 / Office Setup first-month ₹25,000 / Registration ₹10,000 / Other ₹10,000)
+- **Founder Contribution** — ₹5,000 suggested founding contribution (non-investment disclaimer)
+- **Contribution Levels** — 4 cards: ₹5,000 / ₹10,000 / ₹25,000 / ₹50,000+ — each with "Contribution does not provide ownership, shares or profit entitlement"
+- **What We Expect From a Founder** — Time • Knowledge • Network • Integrity • Commitment
+- **Who Should Apply?** — 8 categories (Educators, Tech Professionals, Entrepreneurs, Retired Professionals, Community Leaders, Media, Social Workers, Young Professionals)
+- **Selection Process** — 5-step timeline: Apply → Review → Conversation → Selection → Induction
+- **Transparency** — Foundation bank account, receipts, documented expenditure, financial reporting, governing-body oversight, conflict-of-interest disclosure, no personal ownership
+- **Application Form** — Full founding member application to `starhindis.com@gmail.com`
+
+---
+
+## 🔧 Development
 
 ```bash
-# Install Vercel CLI
-npm install -g vercel
+# Install dependencies
+npm install
 
-# Project folder mein jaao
-cd starhindis-vercel
+# Build for production
+npm run build
 
-# Deploy karo
-vercel
-
-# Production deploy
-vercel --prod
+# Run production server locally
+npm run start
 ```
 
----
-
-## 📁 Project Files
-
-```
-starhindis-vercel/
-├── index.html      ← Complete website (frontend + backend simulation)
-├── vercel.json     ← Vercel configuration
-└── README.md       ← Yeh file
-```
-
----
-
-## 🔐 Admin Panel Access
-
-Website mein Admin Panel included hai:
-- **URL:** Website ke bottom mein `#admin` section
-- **Password:** `starhindis2026`
-- **Features:** Enrollments, Brand Inquiries, Plan Signups — sab real-time dekhein
-
----
-
-## 🌐 Complete Features
-
-✅ 23 YouTube Channels Directory (filterable + searchable)
-✅ Sacred Channel — Makka Madina Aqsa
-✅ Star Hindis Academy (6 courses with enrollment)
-✅ Creator Network with earning calculator
-✅ Brand Sponsorship Portal (6 service types)
-✅ 4 Membership Plans (Free/Pro/Brand/Enterprise)
-✅ Multi-step Creator Enrollment Form
-✅ Income Projection Table (₹90L+ potential)
-✅ 30-Day Action Plan
-✅ PR & Media Services section
-✅ Social Media links (7 platforms)
-✅ Founder Section (Mohammad Ishaq)
-✅ Admin Dashboard with data export
-✅ Modal system (15+ interactive modals)
-✅ WhatsApp floating button
-✅ Mobile responsive design
-✅ Animated counters & scroll effects
-
----
-
-## 💰 Revenue Potential
-
-| Source | 12 Month Target |
-|---|---|
-| YouTube (23 channels) | ₹5–15L/month |
-| Brand Sponsorships | ₹10–50L/month |
-| Academy Courses | ₹5–10L/month |
-| Creator Agency | ₹5–10L/month |
-| **Total** | **₹35L–1Cr/month** |
+All pages are statically prerendered at build time.
 
 ---
 
@@ -105,7 +132,7 @@ Website mein Admin Panel included hai:
 - YouTube: https://www.youtube.com/@StarHindis
 - WhatsApp: https://whatsapp.com/channel/0029VbB4Rv1It5rwuKwvst1o
 - LinkedIn: https://www.linkedin.com/company/starhindis/
-- Threads: https://www.thread.com/StarHindis
+- Threads: https://www.threads.net/@StarHindis
 - Linktree: https://linktr.ee/starhindis
 
 ---
@@ -115,6 +142,14 @@ Website mein Admin Panel included hai:
 **Mohammad Ishaq** — Founder & Visionary, Star Hindis
 - 🌐 https://www.ishaaq.in
 - ▶️ https://www.youtube.com/@StarIshaaq
+
+---
+
+## 🔐 Admin Credentials
+
+Seed tenant: **shweta-computers**
+- Email: admin@shwetacomputers.in
+- Password: Admin@123
 
 ---
 
