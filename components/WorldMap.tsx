@@ -119,7 +119,7 @@ const REGIONS: LanguageRegion[] = [
     x: 570,
     y: 210,
     color: '#ef4444',
-    channel: CHANNELS.find((c) => c.handle === 'StarHindiArabi')!,
+    channel: CHANNELS.find((c) => c.handle === 'StarHindisArabic')!,
   },
   {
     language: 'فارسی (Persian)',
@@ -135,7 +135,7 @@ const REGIONS: LanguageRegion[] = [
     x: 415,
     y: 275,
     color: '#10b981',
-    channel: CHANNELS.find((c) => c.handle === 'StarHindiFrench')!,
+    channel: CHANNELS.find((c) => c.handle === 'StarHindisFrench')!,
   },
   {
     language: 'Deutsch (German)',
@@ -143,7 +143,7 @@ const REGIONS: LanguageRegion[] = [
     x: 480,
     y: 260,
     color: '#059669',
-    channel: CHANNELS.find((c) => c.handle === 'StarHindiGerman')!,
+    channel: CHANNELS.find((c) => c.handle === 'StarHindisGerman')!,
   },
   {
     language: 'Español (Spanish)',
@@ -151,7 +151,7 @@ const REGIONS: LanguageRegion[] = [
     x: 370,
     y: 330,
     color: '#047857',
-    channel: CHANNELS.find((c) => c.handle === 'StarHindiSpanish')!,
+    channel: CHANNELS.find((c) => c.handle === 'StarHindisSpanish')!,
   },
   {
     language: 'Português (Portuguese)',
@@ -176,6 +176,22 @@ const REGIONS: LanguageRegion[] = [
     y: 230,
     color: '#2563eb',
     channel: CHANNELS.find((c) => c.handle === 'StarHindisTurkish')!,
+  },
+  {
+    language: 'Русский (Russian)',
+    name: 'Russia',
+    x: 740,
+    y: 220,
+    color: '#ffffff',
+    channel: CHANNELS.find((c) => c.handle === 'StarHindisRussian')!,
+  },
+  {
+    language: '日本語 (Japanese)',
+    name: 'Japan',
+    x: 780,
+    y: 260,
+    color: '#ffffff',
+    channel: CHANNELS.find((c) => c.handle === 'StarHindisJapanese')!,
   },
   {
     language: 'संस्कृत (Sanskrit)',
