@@ -19,6 +19,8 @@ export const WORDMARKS: Record<string, string> = {
   pt: 'Star Hindis',
   zh: '星辉印度',
   tr: 'Star Hindis',
+  ru: 'Стар Хиндис',
+  ja: 'スターヒンディス',
 } as const;
 
 export const LANGUAGE_NAMES: Record<string, string> = {
@@ -41,5 +43,7 @@ export const LANGUAGE_NAMES: Record<string, string> = {
   pt: 'Português',
   zh: '中文',
   tr: 'Türkçe',
+  ru: 'Русский',
+  ja: '日本語',
   en: 'English',
 } as const;
