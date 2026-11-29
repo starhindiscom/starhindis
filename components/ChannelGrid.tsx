@@ -23,10 +23,10 @@ export function ChannelGrid({ initialCategory = 'all' }: { initialCategory?: Fil
             : CHANNELS.filter((c) => c.category !== 'Main' && c.category !== 'Languages');
 
   const cats = [
-    { id: 'all', label: 'All (29)' },
+    { id: 'all', label: 'All (31)' },
     { id: 'main', label: 'Main' },
     { id: 'special', label: 'Special (6)' },
-    { id: 'languages', label: 'Languages (22)' },
+    { id: 'languages', label: 'Languages (24)' },
     { id: 'sacred', label: 'Sacred' },
   ] as const;
 
@@ -67,8 +67,10 @@ function ChannelCard({ channel }: { channel: (typeof CHANNELS)[number] }) {
 
   return (
     <Link
-      href={`/channels/${channel.id}`}
-      className="group block rounded-2xl border border-gray-100 bg-white p-5 hover:border-brand-300/50 hover:shadow-xl hover:shadow-brand-100/60 transition-all hover:-translate-y-1.5"
+    href={`https://www.youtube.com/@${channel.handle}`}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="group block rounded-2xl border border-gray-100 bg-white p-5 hover:border-brand-300/50 hover:shadow-xl hover:shadow-brand-100/60 transition-all hover:-translate-y-1.5"
     >
       <div className="flex items-start gap-3 mb-4">
         <div className={`flex-shrink-0 w-10 h-10 rounded-xl flex items-center justify-center text-xl font-bold shadow-md ${colorClass}`}>
@@ -86,9 +88,9 @@ function ChannelCard({ channel }: { channel: (typeof CHANNELS)[number] }) {
       </div>
       <p className="text-sm text-gray-600 mb-4 line-clamp-2">{channel.tagline}</p>
       <div className="mt-auto pt-4 border-t border-gray-50 flex items-center justify-between">
-        <span className="text-xs font-bold text-gray-400 uppercase tracking-wider">Channel Page</span>
+        <span className="text-xs font-bold text-gray-400 uppercase tracking-wider">YouTube</span>
         <div className="flex items-center gap-2 text-brand-600 font-semibold">
-          <Play className="w-3.5 h-3.5" /> Watch Playlist
+          <Play className="w-3.5 h-3.5" /> Open Channel
         </div>
       </div>
     </Link>

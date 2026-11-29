@@ -120,7 +120,7 @@ const FAQS = [
   },
   {
     q: 'Does contributing guarantee Founder status?',
-    a: 'No. Applications are subject to the Foundation\'s eligibility and governance process.',
+    a: 'No. Applications are subject to the Foundation\u2019s eligibility and governance process.',
   },
   {
     q: 'Can I contribute more than ₹5,000?',
@@ -128,7 +128,7 @@ const FAQS = [
   },
   {
     q: 'Can I contribute skills instead of money?',
-    a: 'You may apply as a volunteer/supporter, subject to the Foundation\'s policies. Volunteer time does not automatically substitute for any legally required contribution.',
+    a: 'You may apply as a volunteer/supporter, subject to the Foundation\u2019s policies. Volunteer time does not automatically substitute for any legally required contribution.',
   },
   {
     q: 'Where will the money go?',
