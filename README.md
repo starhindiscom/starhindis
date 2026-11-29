@@ -55,32 +55,32 @@ starhindis/
 
 ## 🌐 31 Channels — Master List
 
-| # | Channel | Language | Handle |
+| # | Channel Name (Native Script) | Language (Native Script) | Handle |
 |---|---|---|---|
-| 01 | Star Hindis | हिन्दी | `@StarHindis` |
-| 02 | Star Hindis | اردو | `@StarHindisUrdu` |
-| 03 | Star Hindis | தமிழ் | `@StarHindisTamil` |
-| 04 | Star Hindis | తెలుగు | `@StarHindisTelugu` |
-| 05 | Star Hindis | বাংলা | `@StarHindisBengali` |
-| 06 | Star Hindis | मराठी | `@StarHindisMarathi` |
-| 07 | Star Hindis | ગુજરાતી | `@StarHindisGujarati` |
-| 08 | Star Hindis | ಕನ್ನಡ | `@StarHindisKannada` |
-| 09 | Star Hindis | മലയാളം | `@StarHindisMalayalam` |
-| 10 | Star Hindis | ਪੰਜਾਬੀ | `@StarHindisPunjabi` |
-| 11 | Star Hindis | ଓଡ଼ିଆ | `@StarHindisOdia` |
-| 12 | Star Hindis | অসমীয়া | `@StarHindisAssamese` |
-| 13 | Star Hindis English | English | `@StarHindisEnglish` |
-| 14 | Star Hindis Arabic | العربية | `@StarHindisArabic` |
-| 15 | Star Hindis French | Français | `@StarHindisFrench` |
-| 16 | Star Hindis German | Deutsch | `@StarHindisGerman` |
-| 17 | Star Hindis Spanish | Español | `@StarHindisSpanish` |
-| 18 | Star Hindis Portuguese | Português | `@StarHindisPortuguese` |
-| 19 | Star Hindis Russian | Русский | `@StarHindisRussian` |
-| 20 | Star Hindis Japanese | 日本語 | `@StarHindisJapanese` |
-| 21 | Star Hindis Mandarin | 中文 | `@StarHindisChinese` |
-| 22 | Star Hindis Turkish | Türkçe | `@StarHindisTurkish` |
-| 23 | Star Hindis Sanskrit | संस्कृत | `@StarHindisSanskrit` |
-| 24 | Star Hindis Persian | فارسی | `@StarHindisPersian` |
+| 01 | स्टार हिंदीस | हिन्दी | `@StarHindis` |
+| 02 | اسٹار ہندیس | اردو | `@StarHindisUrdu` |
+| 03 | ஸ்டார் ஹிந்திஸ் | தமிழ் | `@StarHindisTamil` |
+| 04 | స్టార్ హిందీస్ | తెలుగు | `@StarHindisTelugu` |
+| 05 | স্টার হিন্দিস | বাংলা | `@StarHindisBengali` |
+| 06 | स्टार हिंदीस | मराठी | `@StarHindisMarathi` |
+| 07 | સ્ટાર હિન્દિસ | ગુજરાતી | `@StarHindisGujarati` |
+| 08 | ಸ್ಟಾರ್ ಹಿಂದಿಸ್ | ಕನ್ನಡ | `@StarHindisKannada` |
+| 09 |സ്റ്റാർ ഹിന്ദിസ് | മലയാളം | `@StarHindisMalayalam` |
+| 10 | ਸਟਾਰ ਹਿੰਦਿਸ | ਪੰਜਾਬੀ | `@StarHindisPunjabi` |
+| 11 | ଷ୍ଟାର ହିନ୍ଦିସ | ଓଡ଼ିଆ | `@StarHindisOdia` |
+| 12 | ষ্টাৰ হিন্দিছ | অসমীয়া | `@StarHindisAssamese` |
+| 13 | Star Hindis | English | `@StarHindisEnglish` |
+| 14 | ستار هِندِس | عربية | `@StarHindisArabic` |
+| 15 | Star Hindis | Français | `@StarHindisFrench` |
+| 16 | Star Hindis | Deutsch | `@StarHindisGerman` |
+| 17 | Star Hindis | Español | `@StarHindisSpanish` |
+| 18 | Star Hindis | Português | `@StarHindisPortuguese` |
+| 19 | Стар Хиндис | Русский | `@StarHindisRussian` |
+| 20 | スターヒンディス | 日本語 | `@StarHindisJapanese` |
+| 21 | 星辉印度 | 中文 | `@StarHindisChinese` |
+| 22 | Star Hindis | Türkçe | `@StarHindisTurkish` |
+| 23 | Star Hindis | संस्कृत | `@StarHindisSanskrit` |
+| 24 | Star Hindis | فارسی | `@StarHindisPersian` |
 | 25 | Star Hindis Biz | Business | `@StarHindisBiz` |
 | 26 | Star AI Ads | Advertising | `@StarAIAds` |
 | 27 | Star Hindis Fem | Women's Voices | `@StarHindisFem` |
@@ -127,12 +127,12 @@ All pages are statically prerendered at build time.
 
 ## 📱 Social Links
 
-- Instagram: https://www.instagram.com/StarHindis
-- Facebook: https://www.facebook.com/StarHindis
+- Instagram: https://www.instagram.com/MakkaMadinaAqsa
+- Facebook: https://www.facebook.com/MakkaMadinaAqsa
 - YouTube: https://www.youtube.com/@StarHindis
 - WhatsApp: https://whatsapp.com/channel/0029VbB4Rv1It5rwuKwvst1o
 - LinkedIn: https://www.linkedin.com/company/starhindis/
-- Threads: https://www.threads.net/@StarHindis
+- Threads: https://www.threads.net/MakkaMadinaAqsa
 - Linktree: https://linktr.ee/starhindis
 
 ---
@@ -143,15 +143,7 @@ All pages are statically prerendered at build time.
 - 🌐 https://www.ishaaq.in
 - ▶️ https://www.youtube.com/@StarIshaaq
 
----
+--
 
-## 🔐 Admin Credentials
-
-Seed tenant: **shweta-computers**
-- Email: admin@shwetacomputers.in
-- Password: Admin@123
-
----
-
-© 2026 Star Hindis Media Network. All Rights Reserved.
+© 2026 Star Hindis Foundation. All Rights Reserved.
 *Voices Beyond Borders — Stories Without Limits*
