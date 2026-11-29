@@ -11,7 +11,7 @@ A Next.js production app — Star Hindis is India's largest multilingual digital
 - **Framework:** Next.js 14 (App Router)
 - **Styling:** Tailwind CSS
 - **Icons:** Lucide React
-- **Forms:** Formspree (all submission forms post to `starhindis.com@gmail.com`)
+- **Forms:** Formspree (all submission forms post to `starhindis@outlook.com`)
 - **Analytics:** Google Tag Manager (`GTM-PXTF7C`)
 - **Ads:** Google AdSense (`ca-pub-7649377685423392`)
 - **Deploy:** Vercel

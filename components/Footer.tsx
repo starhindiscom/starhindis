@@ -8,6 +8,9 @@ import {
   Mail,
   Linkedin,
   Smartphone,
+  Send,
+  Globe,
+  FileText,
 } from 'lucide-react';
 
 const SOCIAL_ICONS: Record<string, React.ElementType | null> = {
@@ -17,16 +20,24 @@ const SOCIAL_ICONS: Record<string, React.ElementType | null> = {
   Mail,
   Linkedin,
   Smartphone,
+  Send,
+  Globe,
+  FileText,
 } as const;
 
 const SOCIALS = [
+  { name: 'YouTube', handle: '@StarHindis', url: 'https://www.youtube.com/@StarHindis' },
   { name: 'Instagram', handle: '@StarHindis', url: 'https://www.instagram.com/StarHindis' },
   { name: 'Facebook', handle: '@StarHindis', url: 'https://www.facebook.com/StarHindis' },
-  { name: 'YouTube', handle: '@StarHindis', url: 'https://www.youtube.com/@StarHindis' },
+  { name: 'LinkedIn', handle: '@StarHindis', url: 'https://www.linkedin.com/company/StarHindis' },
+  { name: 'X', handle: '@StarHindis', url: 'https://x.com/@StarHindis' },
+  { name: 'Telegram', handle: '@StarHindis', url: 'https://t.me/starhindis' },
   { name: 'WhatsApp', handle: 'Star Hindis Channel', url: 'https://whatsapp.com/channel/0029VbB4Rv1It5rwuKwvst1o' },
-  { name: 'LinkedIn', handle: 'Star Hindis', url: 'https://www.linkedin.com/company/starhindis/' },
-  { name: 'Threads', handle: '@StarHindis', url: 'https://www.threads.net/@StarHindis' },
-  { name: 'Linktree', handle: '@StarHindis', url: 'https://linktr.ee/StarHindis' },
+  { name: 'Email', handle: 'starhindis@outlook.com', url: 'mailto:starhindis@outlook.com' },
+  { name: 'Website', handle: 'starhindis.com', url: 'https://www.starhindis.com' },
+  { name: 'IMO', handle: 'IMO Channel', url: 'https://s.channelcom.tech/1BThx6?from=copy_link' },
+  { name: 'Linktree', handle: '@StarHindis', url: 'https://linktr.ee/starhindis' },
+  { name: 'Arattai', handle: '@starhindis', url: 'https://aratt.ai/@starhindis' },
 ] as const;
 
 export function Footer() {
@@ -45,7 +56,7 @@ export function Footer() {
               India's largest multilingual digital media & monetization ecosystem — 31 channels · 24 languages · Academy · Creator Network · Brand Portal · Sponsorships.
             </p>
             <div className="flex gap-4">
-              <a href="mailto:starhindis.com@gmail.com" className="text-gray-400 hover:text-white transition-colors">
+              <a href="mailto:starhindis@outlook.com" className="text-gray-400 hover:text-white transition-colors">
                 <Mail className="w-5 h-5" />
               </a>
               <a href="https://www.ishaaq.in/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
