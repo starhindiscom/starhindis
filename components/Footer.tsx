@@ -41,7 +41,7 @@ export function Footer() {
               <span className="font-display font-bold text-xl text-brand-600 tracking-tight">Star Hindis</span>
             </div>
             <p className="text-sm text-gray-400 max-w-xs leading-relaxed">
-              India's largest multilingual digital media & monetization ecosystem — 29 channels · 22 languages · Academy · Creator Network · Brand Portal · Sponsorships.
+              India's largest multilingual digital media & monetization ecosystem — 31 channels · 24 languages · Academy · Creator Network · Brand Portal · Sponsorships.
             </p>
             <div className="flex gap-4">
               <a href="mailto:starhindis.com@gmail.com" className="text-gray-400 hover:text-white transition-colors">
