@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { baseMetadata } from '@/lib/seo';
 import { CHANNELS } from '@/lib/data';
 import { notFound } from 'next/navigation';
-import { Star as StarIcon, Play, Users, Clock, ExternalLink, ChevronRight } from 'lucide-react';
+import { Star as StarIcon, Play, Users, Clock, ExternalLink, ChevronRight, Instagram, Facebook } from 'lucide-react';
 
 export const metadata = async ({ params }: { params: { slug: string } }) => {
   const channel = CHANNELS.find((c) => c.id === params.slug);
@@ -120,6 +120,62 @@ export default function ChannelPage({ params }: { params: { slug: string } }) {
                 Watch on YouTube →
               </a>
             </p>
+          </div>
+        </section>
+
+        {/* Follow This Channel — All Socials */}
+        <section className="py-20 bg-white border-t border-gray-100">
+          <div className="container-section">
+            <div className="text-center mb-10">
+              <h2 className="font-display font-bold text-2xl md:text-3xl text-gray-900 mb-4">
+                Follow {channel.name}
+              </h2>
+              <p className="text-gray-600 max-w-2xl mx-auto">
+                Same handle across all platforms — @{channel.handle}
+              </p>
+            </div>
+            <div className="flex flex-wrap justify-center gap-4 max-w-4xl mx-auto">
+              <a
+                href={`https://www.youtube.com/@${channel.handle}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 px-6 py-3 rounded-xl border border-gray-200 bg-white hover:border-brand-300/50 hover:shadow-md transition-colors text-brand-700 font-semibold text-sm"
+              >
+                <ExternalLink className="w-4 h-4" /> YouTube: @{channel.handle}
+              </a>
+              <a
+                href={`https://www.instagram.com/${channel.handle.replace('@', '')}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 px-6 py-3 rounded-xl border border-gray-200 bg-white hover:border-brand-300/50 hover:shadow-md transition-colors text-brand-700 font-semibold text-sm"
+              >
+                <Instagram className="w-4 h-4" /> Instagram: @{channel.handle.replace('@', '')}
+              </a>
+              <a
+                href={`https://www.facebook.com/${channel.handle.replace('@', '')}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 px-6 py-3 rounded-xl border border-gray-200 bg-white hover:border-brand-300/50 hover:shadow-md transition-colors text-brand-700 font-semibold text-sm"
+              >
+                <Facebook className="w-4 h-4" /> Facebook: @{channel.handle.replace('@', '')}
+              </a>
+              <a
+                href={`https://www.threads.net/@${channel.handle.replace('@', '')}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 px-6 py-3 rounded-xl border border-gray-200 bg-white hover:border-brand-300/50 hover:shadow-md transition-colors text-brand-700 font-semibold text-sm"
+              >
+                <span className="w-4 h-4 flex items-center justify-center text-lg">🧵</span> Threads: @{channel.handle.replace('@', '')}
+              </a>
+              <a
+                href={`https://linktr.ee/${channel.handle.replace('@', '')}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 px-6 py-3 rounded-xl border border-gray-200 bg-white hover:border-brand-300/50 hover:shadow-md transition-colors text-brand-700 font-semibold text-sm"
+              >
+                <ExternalLink className="w-4 h-4" /> Linktree: @{channel.handle.replace('@', '')}
+              </a>
+            </div>
           </div>
         </section>
 

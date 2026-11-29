@@ -20,12 +20,13 @@ const SOCIAL_ICONS: Record<string, React.ElementType | null> = {
 } as const;
 
 const SOCIALS = [
-  { name: 'Instagram', handle: 'MakkaMadinaAqsa', url: 'https://www.instagram.com/MakkaMadinaAqsa' },
-  { name: 'Facebook', handle: 'MakkaMadinaAqsa', url: 'https://www.facebook.com/MakkaMadinaAqsa' },
+  { name: 'Instagram', handle: '@StarHindis', url: 'https://www.instagram.com/StarHindis' },
+  { name: 'Facebook', handle: '@StarHindis', url: 'https://www.facebook.com/StarHindis' },
   { name: 'YouTube', handle: '@StarHindis', url: 'https://www.youtube.com/@StarHindis' },
   { name: 'WhatsApp', handle: 'Star Hindis Channel', url: 'https://whatsapp.com/channel/0029VbB4Rv1It5rwuKwvst1o' },
   { name: 'LinkedIn', handle: 'Star Hindis', url: 'https://www.linkedin.com/company/starhindis/' },
-  { name: 'Threads', handle: 'MakkaMadinaAqsa', url: 'https://www.threads.net/@MakkaMadinaAqsa' },
+  { name: 'Threads', handle: '@StarHindis', url: 'https://www.threads.net/@StarHindis' },
+  { name: 'Linktree', handle: '@StarHindis', url: 'https://linktr.ee/StarHindis' },
 ] as const;
 
 export function Footer() {
