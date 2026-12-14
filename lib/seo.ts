@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { LANGUAGES, getLanguageBySubdomain, getLanguageDomain, getMainDomain } from '@/lib/languages';
 
 export const SITE = {
   name: 'Star Hindis',
@@ -34,8 +35,13 @@ export const SOCIALS = [
   { label: 'YouTube', href: 'https://www.youtube.com/@StarHindis', icon: 'youtube' },
   { label: 'WhatsApp', href: 'https://whatsapp.com/channel/0029VbB4Rv1It5rwuKwvst1o', icon: 'message-circle' },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/company/starhindis/', icon: 'linkedin' },
-  { label: 'Threads', href: 'https://www.threads.net/@StarHindis', icon: 'threads' },
+  { label: 'X', href: 'https://x.com/@StarHindis', icon: 'external-link' },
+  { label: 'Telegram', href: 'https://t.me/starhindis', icon: 'send' },
+  { label: 'Email', href: 'mailto:starhindis@outlook.com', icon: 'mail' },
+  { label: 'Website', href: 'https://www.starhindis.com', icon: 'globe' },
+  { label: 'IMO', href: 'https://s.channelcom.tech/1BThx6?from=copy_link', icon: 'file-text' },
   { label: 'Linktree', href: 'https://linktr.ee/starhindis', icon: 'link' },
+  { label: 'Arattai', href: 'https://aratt.ai/@starhindis', icon: 'external-link' },
 ] as const;
 
 export function baseMetadata(title?: string, desc?: string): Metadata {
@@ -63,3 +69,44 @@ export function baseMetadata(title?: string, desc?: string): Metadata {
     authors: [{ name: SITE.founder.name }],
   };
 }
+
+export function languageMetadata(langCode: string): Metadata | null {
+  const lang = LANGUAGES.find((l) => l.languageCode === langCode);
+  if (!lang) return null;
+
+  const canonicalUrl = getLanguageDomain(lang.subdomain);
+  const alternates = LANGUAGES.filter((l) => l.enabled && l.subdomain !== lang.subdomain).map((l) => ({
+    lang: l.languageCode === 'en' ? 'en-US' : l.languageCode,
+    url: getLanguageDomain(l.subdomain),
+  }));
+
+  return {
+    ...baseMetadata(lang.seoTitle, lang.seoDescription),
+    metadataBase: new URL(canonicalUrl),
+    alternates: {
+      canonical: canonicalUrl,
+      languages: Object.fromEntries(alternates.map((a) => [a.lang, a.url])),
+    },
+    openGraph: {
+      title: lang.seoTitle,
+      description: lang.seoDescription,
+      type: 'website',
+      url: canonicalUrl,
+      siteName: SITE.name,
+      images: [{ url: SITE.ogImage, width: 1200, height: 630, alt: lang.nativeStarHindisName }],
+      locale: lang.languageCode === 'en' ? 'en_IN' : `${lang.languageCode}_IN`,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: lang.seoTitle,
+      description: lang.seoDescription,
+      images: [SITE.ogImage],
+    },
+    robots: 'index, follow',
+    authors: [{ name: SITE.founder.name }],
+    other: {
+      'og:locale': lang.languageCode === 'en' ? 'en_IN' : `${lang.languageCode}_IN`,
+    },
+  };
+}
+
