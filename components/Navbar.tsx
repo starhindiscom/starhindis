@@ -2,9 +2,10 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
-import { Menu, X, Star as StarIcon, Instagram, Facebook, Youtube, MessageCircle, Linkedin, ExternalLink, ChevronRight } from 'lucide-react';
+import { Menu, X, Star as StarIcon, Instagram, Facebook, Youtube, MessageCircle, Linkedin, ExternalLink, ChevronRight, Globe, ArrowRight } from 'lucide-react';
 import { StarLogo, Wordmark } from '@/components/Logo';
 import { NAV_LINKS, SOCIALS } from '@/lib/seo';
+import { LANGUAGES } from '@/lib/languages';
 import { cn } from '@/lib/utils';
 
 const SOCIAL_ICONS: Record<string, React.ElementType> = {
@@ -48,6 +49,12 @@ export function Navbar() {
             <Link href="/creator" className="text-brand-600 hover:text-brand-700 font-semibold underline underline-offset-4">
               Join as Creator
             </Link>
+            {/* Language Switcher */}
+            <div className="flex items-center gap-2 px-3 py-2 rounded-xl border border-gray-200 bg-white text-gray-700 font-medium text-sm hover:bg-gray-50 transition-colors">
+              <Globe className="w-4 h-4" />
+              <span className="hidden sm:inline">EN</span>
+              <ArrowRight className="w-3 h-3" />
+            </div>
           </div>
 
           <div className="flex items-center gap-3">
